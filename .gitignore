@@ -1,0 +1,30 @@
+# Ignore the dataset as per assignment instructions
+Position_Salaries.csv
+
+# Python Cache and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (if you created one)
+venv/
+env/
+.venv/
+.env
+
+# Jupyter Notebook checkpoints (just in case you also made an .ipynb file)
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
